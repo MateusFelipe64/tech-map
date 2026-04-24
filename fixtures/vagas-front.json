@@ -1,0 +1,137 @@
+[
+  {
+    "id": 2141000001,
+    "number": 9001,
+    "title": "[Júnior] Desenvolvedor Frontend React - Remoto - CLT",
+    "labels": [{"name": "Júnior"}, {"name": "Remoto"}, {"name": "CLT"}],
+    "html_url": "https://github.com/frontendbr/vagas/issues/9001",
+    "created_at": "2024-11-10T10:00:00Z",
+    "state": "open"
+  },
+  {
+    "id": 2141000002,
+    "number": 9002,
+    "title": "[Estágio] Estagiário de Desenvolvimento Web - São Paulo",
+    "labels": [{"name": "Estágio"}, {"name": "Presencial"}, {"name": "São Paulo"}],
+    "html_url": "https://github.com/frontendbr/vagas/issues/9002",
+    "created_at": "2024-11-09T14:30:00Z",
+    "state": "open"
+  },
+  {
+    "id": 2141000003,
+    "number": 9003,
+    "title": "[Pleno] Engenheiro de Software Frontend - Vue.js - PJ",
+    "labels": [{"name": "Pleno"}, {"name": "Remoto"}, {"name": "PJ"}, {"name": "Vue.js"}],
+    "html_url": "https://github.com/frontendbr/vagas/issues/9003",
+    "created_at": "2024-11-08T09:00:00Z",
+    "state": "open"
+  },
+  {
+    "id": 2141000004,
+    "number": 9004,
+    "title": "[Sênior] Frontend Engineer TypeScript - Fintech - Remoto",
+    "labels": [{"name": "Sênior"}, {"name": "Remoto"}, {"name": "TypeScript"}, {"name": "CLT"}],
+    "html_url": "https://github.com/frontendbr/vagas/issues/9004",
+    "created_at": "2024-11-07T16:00:00Z",
+    "state": "open"
+  },
+  {
+    "id": 2141000005,
+    "number": 9005,
+    "title": "Jovem Aprendiz - Suporte e Desenvolvimento Web - Curitiba",
+    "labels": [{"name": "Jovem Aprendiz"}, {"name": "Presencial"}, {"name": "CLT"}],
+    "html_url": "https://github.com/frontendbr/vagas/issues/9005",
+    "created_at": "2024-11-06T11:00:00Z",
+    "state": "open"
+  },
+  {
+    "id": 2141000006,
+    "number": 9006,
+    "title": "[Júnior] React Developer - Startup de Saúde - Remoto",
+    "labels": [{"name": "Júnior"}, {"name": "Remoto"}, {"name": "React"}, {"name": "PJ"}],
+    "html_url": "https://github.com/frontendbr/vagas/issues/9006",
+    "created_at": "2024-11-05T13:00:00Z",
+    "state": "open"
+  },
+  {
+    "id": 2141000007,
+    "number": 9007,
+    "title": "[Trainee] Programa Trainee Tech - Frontend - 2025",
+    "labels": [{"name": "Trainee"}, {"name": "Híbrido"}, {"name": "CLT"}],
+    "html_url": "https://github.com/frontendbr/vagas/issues/9007",
+    "created_at": "2024-11-04T10:00:00Z",
+    "state": "open"
+  },
+  {
+    "id": 2141000008,
+    "number": 9008,
+    "title": "[Especialista] Staff Engineer Frontend - Plataforma de E-commerce",
+    "labels": [{"name": "Especialista"}, {"name": "Remoto"}, {"name": "React"}, {"name": "CLT"}],
+    "html_url": "https://github.com/frontendbr/vagas/issues/9008",
+    "created_at": "2024-11-03T09:30:00Z",
+    "state": "open"
+  },
+  {
+    "id": 2141000009,
+    "number": 9009,
+    "title": "Desenvolvedor Frontend - Angular - Pleno - Híbrido SP",
+    "labels": [{"name": "Pleno"}, {"name": "Híbrido"}, {"name": "Angular"}, {"name": "CLT"}],
+    "html_url": "https://github.com/frontendbr/vagas/issues/9009",
+    "created_at": "2024-11-02T15:00:00Z",
+    "state": "open"
+  },
+  {
+    "id": 2141000010,
+    "number": 9010,
+    "title": "[Júnior] Desenvolvedor Web - Next.js - Empresa de Logística",
+    "labels": [{"name": "Júnior"}, {"name": "Remoto"}, {"name": "Next.js"}],
+    "html_url": "https://github.com/frontendbr/vagas/issues/9010",
+    "created_at": "2024-11-01T12:00:00Z",
+    "state": "open"
+  },
+  {
+    "id": 2141000011,
+    "number": 9011,
+    "title": "[Sênior] Lead Frontend Engineer - React + GraphQL - Startup",
+    "labels": [{"name": "Sênior"}, {"name": "Remoto"}, {"name": "React"}, {"name": "PJ"}],
+    "html_url": "https://github.com/frontendbr/vagas/issues/9011",
+    "created_at": "2024-10-31T10:00:00Z",
+    "state": "open"
+  },
+  {
+    "id": 2141000012,
+    "number": 9012,
+    "title": "Estágio em UX Engineering - Design Systems - São Paulo",
+    "labels": [{"name": "Estágio"}, {"name": "Híbrido"}, {"name": "São Paulo"}],
+    "html_url": "https://github.com/frontendbr/vagas/issues/9012",
+    "created_at": "2024-10-30T14:00:00Z",
+    "state": "open"
+  },
+  {
+    "id": 2141000013,
+    "number": 9013,
+    "title": "Frontend Developer - Mobile-first - React Native",
+    "labels": [{"name": "Remoto"}, {"name": "React"}, {"name": "PJ"}],
+    "html_url": "https://github.com/frontendbr/vagas/issues/9013",
+    "created_at": "2024-10-29T11:00:00Z",
+    "state": "open"
+  },
+  {
+    "id": 2141000014,
+    "number": 9014,
+    "title": "[Pleno] Engenheiro Frontend - Micro-frontends - Banco Digital",
+    "labels": [{"name": "Pleno"}, {"name": "Remoto"}, {"name": "TypeScript"}, {"name": "CLT"}],
+    "html_url": "https://github.com/frontendbr/vagas/issues/9014",
+    "created_at": "2024-10-28T09:00:00Z",
+    "state": "open"
+  },
+  {
+    "id": 2141000015,
+    "number": 9015,
+    "title": "[Júnior] Dev Frontend - Svelte - Remoto - Empresa de Educação",
+    "labels": [{"name": "Júnior"}, {"name": "Remoto"}, {"name": "CLT"}],
+    "html_url": "https://github.com/frontendbr/vagas/issues/9015",
+    "created_at": "2024-10-27T13:00:00Z",
+    "state": "open"
+  }
+]

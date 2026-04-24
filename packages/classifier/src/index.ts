@@ -1,0 +1,1 @@
+export { classifyVagaByTitleAndLabels } from './heuristic';

@@ -1,0 +1,137 @@
+[
+  {
+    "id": 2142000001,
+    "number": 7001,
+    "title": "[Júnior] Backend Developer Node.js - Remoto - CLT",
+    "labels": [{"name": "Júnior"}, {"name": "Remoto"}, {"name": "CLT"}, {"name": "Node.js"}],
+    "html_url": "https://github.com/backend-br/vagas/issues/7001",
+    "created_at": "2024-11-10T11:00:00Z",
+    "state": "open"
+  },
+  {
+    "id": 2142000002,
+    "number": 7002,
+    "title": "[Sênior] Engenheiro Backend Python - Machine Learning Platform",
+    "labels": [{"name": "Sênior"}, {"name": "Remoto"}, {"name": "Python"}, {"name": "PJ"}],
+    "html_url": "https://github.com/backend-br/vagas/issues/7002",
+    "created_at": "2024-11-09T10:00:00Z",
+    "state": "open"
+  },
+  {
+    "id": 2142000003,
+    "number": 7003,
+    "title": "[Estágio] Estagiário de Desenvolvimento Backend - Java Spring",
+    "labels": [{"name": "Estágio"}, {"name": "Híbrido"}, {"name": "Java"}, {"name": "CLT"}],
+    "html_url": "https://github.com/backend-br/vagas/issues/7003",
+    "created_at": "2024-11-08T14:00:00Z",
+    "state": "open"
+  },
+  {
+    "id": 2142000004,
+    "number": 7004,
+    "title": "[Pleno] Desenvolvedor Backend Go - Microsserviços - Fintech",
+    "labels": [{"name": "Pleno"}, {"name": "Remoto"}, {"name": "Go"}, {"name": "PJ"}],
+    "html_url": "https://github.com/backend-br/vagas/issues/7004",
+    "created_at": "2024-11-07T09:00:00Z",
+    "state": "open"
+  },
+  {
+    "id": 2142000005,
+    "number": 7005,
+    "title": "[Especialista] Principal Engineer - Plataforma de Dados - AWS",
+    "labels": [{"name": "Especialista"}, {"name": "Remoto"}, {"name": "CLT"}],
+    "html_url": "https://github.com/backend-br/vagas/issues/7005",
+    "created_at": "2024-11-06T16:00:00Z",
+    "state": "open"
+  },
+  {
+    "id": 2142000006,
+    "number": 7006,
+    "title": "[Júnior] Desenvolvedor PHP Laravel - Agência Digital - SP",
+    "labels": [{"name": "Júnior"}, {"name": "Presencial"}, {"name": "CLT"}, {"name": "PHP"}],
+    "html_url": "https://github.com/backend-br/vagas/issues/7006",
+    "created_at": "2024-11-05T11:00:00Z",
+    "state": "open"
+  },
+  {
+    "id": 2142000007,
+    "number": 7007,
+    "title": "Jovem Aprendiz - Programação e Banco de Dados - Rio de Janeiro",
+    "labels": [{"name": "Jovem Aprendiz"}, {"name": "Presencial"}, {"name": "CLT"}],
+    "html_url": "https://github.com/backend-br/vagas/issues/7007",
+    "created_at": "2024-11-04T10:00:00Z",
+    "state": "open"
+  },
+  {
+    "id": 2142000008,
+    "number": 7008,
+    "title": "[Trainee] Programa de Trainee em Engenharia de Software 2025",
+    "labels": [{"name": "Trainee"}, {"name": "Híbrido"}, {"name": "CLT"}],
+    "html_url": "https://github.com/backend-br/vagas/issues/7008",
+    "created_at": "2024-11-03T09:00:00Z",
+    "state": "open"
+  },
+  {
+    "id": 2142000009,
+    "number": 7009,
+    "title": "[Pleno] Backend Engineer Ruby on Rails - E-commerce",
+    "labels": [{"name": "Pleno"}, {"name": "Remoto"}, {"name": "Ruby"}, {"name": "PJ"}],
+    "html_url": "https://github.com/backend-br/vagas/issues/7009",
+    "created_at": "2024-11-02T14:00:00Z",
+    "state": "open"
+  },
+  {
+    "id": 2142000010,
+    "number": 7010,
+    "title": "[Sênior] Arquiteto de Software - Sistemas Distribuídos - Banco",
+    "labels": [{"name": "Sênior"}, {"name": "Híbrido"}, {"name": "CLT"}],
+    "html_url": "https://github.com/backend-br/vagas/issues/7010",
+    "created_at": "2024-11-01T10:00:00Z",
+    "state": "open"
+  },
+  {
+    "id": 2142000011,
+    "number": 7011,
+    "title": "[Júnior] Desenvolvedor Node.js + TypeScript - Startup de Logística",
+    "labels": [{"name": "Júnior"}, {"name": "Remoto"}, {"name": "Node.js"}, {"name": "TypeScript"}],
+    "html_url": "https://github.com/backend-br/vagas/issues/7011",
+    "created_at": "2024-10-31T13:00:00Z",
+    "state": "open"
+  },
+  {
+    "id": 2142000012,
+    "number": 7012,
+    "title": "Backend Developer - Kotlin - Pleno - Remoto",
+    "labels": [{"name": "Pleno"}, {"name": "Remoto"}, {"name": "Kotlin"}, {"name": "PJ"}],
+    "html_url": "https://github.com/backend-br/vagas/issues/7012",
+    "created_at": "2024-10-30T11:00:00Z",
+    "state": "open"
+  },
+  {
+    "id": 2142000013,
+    "number": 7013,
+    "title": "[Estágio] Estagiário DevOps / Backend - Python ou Node - Remoto",
+    "labels": [{"name": "Estágio"}, {"name": "Remoto"}, {"name": "Python"}, {"name": "Node.js"}],
+    "html_url": "https://github.com/backend-br/vagas/issues/7013",
+    "created_at": "2024-10-29T09:00:00Z",
+    "state": "open"
+  },
+  {
+    "id": 2142000014,
+    "number": 7014,
+    "title": "[Sênior] Lead Backend Engineer - Staff - Infraestrutura Cloud",
+    "labels": [{"name": "Sênior"}, {"name": "Remoto"}, {"name": "CLT"}],
+    "html_url": "https://github.com/backend-br/vagas/issues/7014",
+    "created_at": "2024-10-28T16:00:00Z",
+    "state": "open"
+  },
+  {
+    "id": 2142000015,
+    "number": 7015,
+    "title": "[Júnior] Desenvolvedor Backend Java - Empresa de RH Tech",
+    "labels": [{"name": "Júnior"}, {"name": "Híbrido"}, {"name": "Java"}, {"name": "CLT"}],
+    "html_url": "https://github.com/backend-br/vagas/issues/7015",
+    "created_at": "2024-10-27T12:00:00Z",
+    "state": "open"
+  }
+]
